@@ -1,4 +1,5 @@
 const lista = document.querySelector(".lista");
+const titulo = document.querySelector(".titulo")
 
 const temas = [
     "animais", "anime", "desenho", "pokemon", "amor", "comidas", "times"
@@ -464,7 +465,7 @@ const modelos = {
             mensagem: "https://wa.me/5512988520109?text=Ol%C3%A1!%20Eu%20quero%20o%20chaveiro%20do%20Gremio"
         },
         6: {
-            nome: "Cruzeiro",
+            nome: "Santos",
             src: "../midia/Santos.png",
             mensagem: "https://wa.me/5512988520109?text=Ol%C3%A1!%20Eu%20quero%20o%20chaveiro%20do%20Santos"
         }
@@ -473,9 +474,10 @@ const modelos = {
 
 function renderizar(temaEscolhido = localStorage.getItem("tema")) {
     if (!lista) return;
-
+    console.log(temaEscolhido)
     const temaValido = temas.includes(temaEscolhido) ? temaEscolhido : temas[0];
     const itens = modelos[temaValido];
+    titulo.innerHTML = temaEscolhido
 
     lista.innerHTML = "";
 
