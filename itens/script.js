@@ -351,7 +351,7 @@ const modelos = {
             mensagem: "https://wa.me/5512988520109?text=Ol%C3%A1!%20Eu%20quero%20o%20chaveiro%20de%20xicara%20com%20coracao"
         }
     },
-    comidas: {
+    comida: {
         0: {
             nome: "Hambúrguer",
             src: "../midia/hamburguer.png",
